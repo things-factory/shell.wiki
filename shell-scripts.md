@@ -10,7 +10,7 @@ clear
 
 echo ""
 echo "###########################"
-echo "## OPA APP Starting ##"
+echo "##   OPA APP Starting!   ##"
 echo "###########################"
 echo ""
 
@@ -30,7 +30,7 @@ clear
 
 echo ""
 echo "###########################"
-echo "## OPA APP Stopping ##"
+echo "##   OPA APP Stopping!   ##"
 echo "###########################"
 echo ""
 
