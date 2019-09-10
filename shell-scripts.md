@@ -1,3 +1,7 @@
+# Table of Contents
+1. [Start Script](#start-script)
+2. [Stop Script](#stop-script)
+
 # Start Script
 ```shell
 #! /bin/bash
@@ -18,7 +22,7 @@ cd $APP_PATH
 nohup yarn serve & > /dev/null #can use npm instead of yarn
 ```
 
-# Stop script
+# Stop Script
 ```shell
 #! /bin/bash
   
