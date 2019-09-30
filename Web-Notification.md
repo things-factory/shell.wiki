@@ -1,0 +1,1 @@
+![Web-notification-diagram](https://github.com/things-factory/shell/blob/_wiki_assets/_wiki/assets/web-notification-diagram.png)
