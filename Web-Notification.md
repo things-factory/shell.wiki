@@ -10,12 +10,12 @@ import { sendNotification } from '@things-factory/shell'
 const url = new URL('https://demo.opa-x.com')
 url.pathname = '/domain/demo/board-viewer/6eb389e6-5b11-4c76-8924-64994f02347d'
 const msg = {
-  title: 'Test notification!',
-  body: 'test!',
-  url: url.toString()
+  title: 'Test notification!', // message title
+  body: 'test!', // message body
+  url: url.toString() // url to open browser on notification click
 }
 sendNotification({
-  receiver: 'b7b31176-8354-4035-8e86-69bf8543c194',
+  receiver: 'b7b31176-8354-4035-8e86-69bf8543c194', // ID column of the user table
   message: JSON.stringify(msg)
 })
 
