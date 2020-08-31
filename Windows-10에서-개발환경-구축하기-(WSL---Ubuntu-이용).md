@@ -1,19 +1,19 @@
-# Windows 10에서 개발환경 구축하기 (WSL + Ubuntu 이용)
+# [Windows 10] WSL2 설치하기 (feat. Ubuntu)
 목차
-1. <a href="what-is-wsl">개요</a>
-1. <a href="install-wsl2">WSL2 설치하기</a>
-    1. <a href="check-version-and-update">Windows 버전 확인하기 및 업데이트</a>
-    2. <a href="activate-windows-features">Windows 기능 활성화</a>
-        1. <a href="using-gui">GUI를 이용한 방법</a>
-        2. <a href="using-powershell">CLI를 이용한 방법 (Powershell)</a>
-1. <a href="set-wsl-version">WSL 버전 설정</a>
-    1. <a href="set-default-wsl-version">향후 설치할 WSL의 버전의 기본값을 설정하는 법</a>
-    2. <a href="set-installed-wsl-version">이미 설치된 WSL의 버전을 변경하는 법</a>
-1. <a href="install-released-wsl">WSL 배포판 설치</a>
-    1. <a href="">MS Store를 이용하여 기본 경로에 설치</a>
-    2. <a href="install-manually">직접 다운받아서 원하는 경로에 설치</a>
-1. <a href="run-wsl">WSL 실행하기</a>
-1. <a href="">VSCode 확장 설치하기</a>
+1. <a href="#what-is-wsl">개요</a>
+1. <a href="#install-wsl2">WSL2 설치하기</a>
+    1. <a href="#check-version-and-update">Windows 버전 확인하기 및 업데이트</a>
+    2. <a href="#activate-windows-features">Windows 기능 활성화</a>
+        1. <a href="#using-gui">GUI를 이용한 방법</a>
+        2. <a href="#using-powershell">CLI를 이용한 방법 (Powershell)</a>
+1. <a href="#set-wsl-version">WSL 버전 설정</a>
+    1. <a href="#set-default-wsl-version">향후 설치할 WSL의 버전의 기본값을 설정하는 법</a>
+    2. <a href="#set-installed-wsl-version">이미 설치된 WSL의 버전을 변경하는 법</a>
+1. <a href="#install-released-wsl">WSL 배포판 설치</a>
+    1. <a href="#">MS Store를 이용하여 기본 경로에 설치</a>
+    2. <a href="#install-manually">직접 다운받아서 원하는 경로에 설치</a>
+1. <a href="#run-wsl">WSL 실행하기</a>
+1. <a href="#install-vscode-extension">VSCode 확장 설치하기</a>
 
 <h2 id="what-is-wsl">WSL이란?</h2>
 
