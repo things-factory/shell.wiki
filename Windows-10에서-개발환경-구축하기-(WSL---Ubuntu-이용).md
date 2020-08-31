@@ -10,7 +10,7 @@
     1. <a href="#set-default-wsl-version">향후 설치할 WSL의 버전의 기본값을 설정하는 법</a>
     2. <a href="#set-installed-wsl-version">이미 설치된 WSL의 버전을 변경하는 법</a>
 1. <a href="#install-released-wsl">WSL 배포판 설치</a>
-    1. <a href="#">MS Store를 이용하여 기본 경로에 설치</a>
+    1. <a href="#install-using-ms-store">MS Store를 이용하여 기본 경로에 설치</a>
     2. <a href="#install-manually">직접 다운받아서 원하는 경로에 설치</a>
 1. <a href="#run-wsl">WSL 실행하기</a>
 1. <a href="#install-vscode-extension">VSCode 확장 설치하기</a>
@@ -76,7 +76,7 @@ wsl --set-version <DISTRO> 2 # 여기서 <DISTRO>는 Ubuntu-18.04 등과 같은 
 
 <h2 id="install-released-wsl">WSL 배포판 설치</h2>
 
-<h3>MS Store를 이용하여 기본 경로에 설치</h3>
+<h3 id="install-using-ms-store">MS Store를 이용하여 기본 경로에 설치</h3>
 
 Microsoft Store를 이용하여 설치하는 방법은 정말 엄청나게 간단하다.
 1. Microsoft Store 실행 (시작 버튼을 누르시면 있다)
